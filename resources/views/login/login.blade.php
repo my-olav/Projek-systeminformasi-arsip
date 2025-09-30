@@ -5,7 +5,7 @@
 	<meta charset="UTF-8" />
 	<meta name="_token" content="N8bSUAQ1IjUid9QN8QVI4mRxpCBSz6oyXSwNd9RQ">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title> Login | Dinas Pertanian</title>
+	<title> Login | Royal Safari Garden</title>
 	<link rel="stylesheet" type="text/css" href="{{ url('css/login.css') }}" />
 	<script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
 	<script src="{{ url('js/plugin/webfont/webfont.min.js') }}"></script>
@@ -76,7 +76,7 @@
 
 					<p class="social-text text-center">
 						Crafted with <i class="fas fa-heart text-danger"></i> <br>
-						<center><p>Repost by <a href='https://stokcoding.com/' title='StokCoding.com' target='_blank'>StokCoding.com</a></p></center>
+						<center><p>Repost by <a href='#' title='#' target='_blank'>Anizar | IT RSG</a></p></center>
 
 					</p>
 				</form>
